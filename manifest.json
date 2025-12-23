@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Nextcloud Public Share Direct Link",
+  "version": "0.0.2",
+  "description": "Adds a clipboard button on Nextcloud public share pages to copy a direct WebDAV URL for files.",
+  "permissions": [
+    "clipboardWrite"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*/index.php/s/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "Nextcloud Direct Link"
+  },
+  "author": "FallahiDev"
+}
